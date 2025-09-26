@@ -1,0 +1,412 @@
+.tasks {
+  display: flex;
+  overflow-x: hidden;  /* Prevent horizontal scrolling*/
+
+}
+.tasks {
+  margin-left: 30px; 
+  margin-top: 70px; 
+  padding: 20px; 
+  border-radius: 10px;
+  /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);  */
+}
+
+.tasks-content{
+  margin-left: -60px;
+  margin-top: -80px;
+  padding: 20px;
+  flex: 1;
+}
+
+.tasks-sidebar {
+  position: fixed;
+  top: 57px;
+  background-color: white;
+  width: 190px;
+  padding-top: 5px;
+  color:black;
+  height: 100vh;
+  padding-left:10px;
+  padding-right:10px;
+  box-sizing: border-box;
+} 
+
+.tasks-main {
+  flex: 1;
+  padding: 20px;
+  margin-left:210px;
+  background-color: rgb(255, 255, 255);
+  height: auto;
+  width: 500px;
+  overflow-y: auto; 
+}
+
+.tasks-main2{
+  flex: 1;
+  padding: 20px;
+  margin-left:20px;
+  background-color: rgb(255, 255, 255);
+  min-height: 75vh;
+  height: auto;
+  width: 350px;
+  overflow-y: auto; 
+}
+
+.task-list {
+  margin-top: 20px;
+  color:black;
+}
+
+.todays-tasks-title{
+  color:black;
+  margin-top: 0;
+}
+
+.task-item {
+  background-color: #ffffff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  color: black;
+  position: relative;
+}
+
+.task-item:hover {
+  cursor: pointer;
+}
+
+.task-input{
+  height:35px;
+  margin-right:10px;
+  width: calc(100% - 150px);
+  padding-left:10px;
+  border-radius: 5px;
+}
+
+.addtask-button{
+  background-color: rgb(0, 191, 255);
+  color:black;
+  border: none;
+  height:36px;
+  width:100px;
+  margin-left:15px;
+  border-radius:4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.deletetask-button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left:480px;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.deletetask-button:hover {
+  background-color: darkred;
+}
+
+.tasks-sidebar-links{
+  padding:7px;
+  border-color: rgb(142, 142, 142);
+  border-style: solid;
+  border-width: 1.5px;
+  margin-top:5px;
+}
+ 
+
+body {
+  background-color: rgb(219,219,219);
+  overflow-x: hidden;
+}
+
+body, html {
+  height: 100%;
+  margin: 0;
+  overflow: auto; 
+}
+
+.task-description-title{
+  color:black;
+  margin-top: 0;
+}
+
+.task-details-input {
+  width: 100%;
+  height: auto;
+  min-height: 64vh;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.add-list-icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 95px;
+  padding-top: 5px;
+  cursor: pointer;
+}
+
+.sidebar-lists-heading{
+  display:inline-block;
+  margin: 0 0;  
+}
+
+.sidebar-lists-header{
+  margin-bottom: 10px;
+}
+
+.tasks-sidebar-lists{
+  padding:7px;
+  border-color: rgb(142, 142, 142);
+  border-style: solid;
+  border-width: 1.5px;
+  margin-top:5px;
+  cursor: pointer;
+}
+
+.tasks-sidebar-links:hover{
+  cursor: pointer;
+}
+
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 300px;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 20px;
+}
+
+.popup-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popup-content button {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width:70px;
+}
+
+.popup-content button:hover {
+  background-color: #7e7e7e;
+}
+
+.description-edit-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.description-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.save-button, .cancel-button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.save-button {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.cancel-button {
+  background-color: #f44336;
+  color: white;
+}
+
+.edit-description-button {
+  margin-left: 8px;
+  padding: 2px 6px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.save-button:disabled, .cancel-button:disabled {
+  background-color: #d3d3d3; 
+  color: #a9a9a9; 
+  cursor: not-allowed; 
+}
+
+.toast-notification {
+  position: fixed;
+  top: 50px;
+  right: 20px;
+  background-color: #4BB543;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  animation: fadeInOut 3s ease-in-out;
+}
+
+@keyframes fadeInOut {
+  0%   { opacity: 0; transform: translateX(50px); }
+  10%  { opacity: 1; transform: translateX(0); }
+  90%  { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(50px); }
+}
+
+
+/* Add to your Tasks.css */
+.deadline-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.filter-button {
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filter-button:hover {
+  background: #f5f5f5;
+}
+
+.filter-button.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+/* Add to your Tasks.css */
+.priority-filter, .status-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  flex-wrap: wrap;
+}
+
+/* You can add specific colors for priority buttons */
+.filter-button.priority-none.active {
+  background-color: #f0f0f0;
+  color: #333;
+}
+.filter-button.priority-low.active {
+  background-color: #ffeb3b;
+  color: #000;
+}
+.filter-button.priority-medium.active {
+  background-color: #2196f3;
+  color: white;
+}
+.filter-button.priority-high.active {
+  background-color: #f44336;
+  color: white;
+}
+
+/* Status filter colors */
+.filter-button.status-pending.active {
+  background-color: #ff9800;
+  color: white;
+}
+.filter-button.status-inprogress.active {
+  background-color: #2196f3;
+  color: white;
+}
+.filter-button.status-completed.active {
+  background-color: #4caf50;
+  color: white;
+}
+
+/* Modal Styles */
+.list-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.list-modal-content {
+  background: white;
+  padding: 20px 40px 20px 20px;
+  border-radius: 8px;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.list-modal-input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.list-modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.list-modal-confirm {
+  padding: 8px 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.list-modal-confirm:hover {
+  background-color: #45a049;
+}
+
+.list-modal-cancel {
+  padding: 8px 16px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.list-modal-cancel:hover {
+  background-color: #d32f2f;
+}

@@ -1,0 +1,7 @@
+# Ignore Maven build output and cache
+target/
+
+# Ignore IDE files and logs
+.idea/
+*.iml
+*.log
